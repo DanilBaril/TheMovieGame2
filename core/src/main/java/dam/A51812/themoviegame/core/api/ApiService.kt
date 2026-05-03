@@ -1,17 +1,15 @@
 package dam.A51812.themoviegame.core.api
 
 import com.google.gson.Gson
-import dam.A51812.themoviegame.BuildConfig
 import dam.A51812.themoviegame.core.model.MovieResponse
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL
 
-class ApiService {
-    companion object {
-        fun getUrl(page: Int): String {
-            return "https://api.themoviedb.org/3/movie/popular?api_key=${BuildConfig.TMDB_API_KEY}&page=$page"
-        }
+class ApiService(private val apiKey: String) {
+
+    private fun getUrl(page: Int): String {
+        return "https://api.themoviedb.org/3/movie/popular?api_key=${apiKey}&page=$page"
     }
 
     fun fetchPopularMovies(page: Int): MovieResponse? {
