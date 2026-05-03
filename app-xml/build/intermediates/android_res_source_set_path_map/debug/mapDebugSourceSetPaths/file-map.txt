@@ -1,0 +1,7 @@
+dam.A51812.themoviegame.app-xml-pngs-0 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\build\generated\res\pngs\debug
+dam.A51812.themoviegame.app-xml-updated_navigation_xml-1 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\build\generated\updated_navigation_xml\debug
+dam.A51812.themoviegame.app-xml-packageDebugResources-2 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+dam.A51812.themoviegame.app-xml-packageDebugResources-3 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+dam.A51812.themoviegame.app-xml-debug-4 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\build\intermediates\merged_res\debug\mergeDebugResources
+dam.A51812.themoviegame.app-xml-debug-5 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\src\debug\res
+dam.A51812.themoviegame.app-xml-main-6 C:\Users\DaniC\AndroidStudioProjects\TheMovieGame2\app-xml\src\main\res

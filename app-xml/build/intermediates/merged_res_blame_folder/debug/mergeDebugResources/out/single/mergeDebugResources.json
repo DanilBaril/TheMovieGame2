@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/layout_activity_main.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/layout_activity_game_over.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/layout/activity_game_over.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/xml_backup_rules.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/layout_movie_card.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/layout/movie_card.xml"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dam.A51812.themoviegame.app-xml-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "dam.A51812.themoviegame.app-xml-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
