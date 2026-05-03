@@ -1,10 +1,15 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
 
+val localProperties = Properties()
+localProperties.load(rootProject.file("local.properties").inputStream())
+
 android {
-    namespace = "dam.A51812.themoviegame.xml"
+    namespace = "dam.A51812.themoviegame"
     compileSdk = 36
 
     defaultConfig {
@@ -13,6 +18,12 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+
+        buildConfigField("String", "TMDB_API_KEY", "\"${localProperties["tmdb_api_key"]}\"")
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     compileOptions {

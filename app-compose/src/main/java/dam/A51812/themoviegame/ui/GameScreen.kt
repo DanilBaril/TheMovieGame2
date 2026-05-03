@@ -1,8 +1,14 @@
 package dam.A51812.themoviegame.ui
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.animateIntAsState
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
@@ -33,6 +39,11 @@ fun GameScreen(
         return
     }
 
+    val animatedScore by animateIntAsState(
+        targetValue = gameState.score,
+        label = "score_animation"
+    )
+
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -40,7 +51,7 @@ fun GameScreen(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            text = "Score: ${gameState.score}",
+            text = "Score: $animatedScore",
             fontSize = 24.sp,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(bottom = 16.dp)
@@ -57,12 +68,24 @@ fun GameScreen(
                     modifier = Modifier.weight(1f)
                 )
             }
-            gameState.movieB?.let {
-                MovieCard(
-                    movie = it,
-                    showRating = false,
-                    modifier = Modifier.weight(1f)
-                )
+            
+            Box(modifier = Modifier.weight(1f)) {
+                AnimatedContent(
+                    targetState = gameState.movieB,
+                    transitionSpec = {
+                        slideInHorizontally(initialOffsetX = { fullWidth -> fullWidth }) togetherWith
+                                slideOutHorizontally(targetOffsetX = { fullWidth -> -fullWidth })
+                    },
+                    label = "movieB_transition"
+                ) { targetMovieB ->
+                    if (targetMovieB != null) {
+                        MovieCard(
+                            movie = targetMovieB,
+                            showRating = false,
+                            modifier = Modifier.fillMaxHeight()
+                        )
+                    }
+                }
             }
         }
 

@@ -3,13 +3,13 @@ package dam.A51812.themoviegame.viewmodel
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.MutableLiveData
+import dam.A51812.themoviegame.BuildConfig
 import dam.A51812.themoviegame.core.model.Movie
 import dam.A51812.themoviegame.core.repository.MovieRepository
 
 class GameViewModel(application: Application) : AndroidViewModel(application) {
 
-    // Using a placeholder API key for now. It should be passed from a safe place.
-    private val repository = MovieRepository("API_KEY_PLACEHOLDER")
+    private val repository = MovieRepository(BuildConfig.TMDB_API_KEY)
 
     val movieList = MutableLiveData<List<Movie>>()
     val currentScore = MutableLiveData<Int>()
