@@ -1,4 +1,4 @@
-package dam.A51812.themoviegame.model
+package dam.A51812.themoviegame.core.model
 
 data class Movie(
     val id: Int,

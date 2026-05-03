@@ -1,8 +1,8 @@
-package dam.A51812.themoviegame.api
+package dam.A51812.themoviegame.core.api
 
 import com.google.gson.Gson
 import dam.A51812.themoviegame.BuildConfig
-import dam.A51812.themoviegame.model.MovieResponse
+import dam.A51812.themoviegame.core.model.MovieResponse
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL

@@ -1,7 +1,7 @@
-package dam.A51812.themoviegame.repository
+package dam.A51812.themoviegame.core.repository
 
-import dam.A51812.themoviegame.api.ApiService
-import dam.A51812.themoviegame.model.Movie
+import dam.A51812.themoviegame.core.api.ApiService
+import dam.A51812.themoviegame.core.model.Movie
 
 class MovieRepository {
     private val apiService = ApiService()
